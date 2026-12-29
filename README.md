@@ -11,7 +11,7 @@ Scripts que escrevi durante o [curso de MySQL](https://www.cursoemvideo.com/curs
 | ✅ | [3 – Criando o primeiro Banco de Dados](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/criando-o-primeiro-banco-de-dados/) | [01](01_praticaSQL.sql), [02](02_praticaSQL.sql) |
 | ✅ | [4 – Melhorando a Estrutura do Banco de Dados](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/melhorando-a-estrutura-do-banco-de-dados/) | [03](03_praticaSQL.sql) |
 | ✅ | [5 – Inserindo Dados na Tabela (INSERT INTO)](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/inserindo-dados-na-tabela-insert-into/) | [04](04_praticaSQL.sql), [05](05_praticaSQL.sql) |
-| X | [6 – Alterando a Estrutura da Tabela (ALTER TABLE e DROP TABLE)](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/alterando-a-estrutura-da-tabela-alter-table-e-drop-table/) | |
+| ✅ | [6 – Alterando a Estrutura da Tabela (ALTER TABLE e DROP TABLE)](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/alterando-a-estrutura-da-tabela-alter-table-e-drop-table/) | |
 | ⬜ | [7 – Manipulando Linhas (UPDATE, DELETE e TRUNCATE)](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/manipulando-linhas-update-delete-e-truncate/) | |
 | ⬜ | [8 – Gerenciando Cópias de Segurança MySQL](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/gerenciando-copias-de-seguranca-mysql/) | |
 | ⬜ | [9 – PHPMyAdmin (Parte 1)](https://www.cursoemvideo.com/curso/mysql/aulas/banco-de-dados/modulos/phpmyadmin-parte-1/) | |
